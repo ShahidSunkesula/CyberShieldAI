@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# CatBoost
+catboost_info/
+
+# Uploaded Files
+uploads/*
+
+# Trained Models
+models/*.pkl
+
+# Generated Reports
+reports/*.png
+reports/*.csv
+reports/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db

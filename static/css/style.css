@@ -1,0 +1,297 @@
+/* =====================================================
+   CyberShield AI
+   Professional Cyber Security Theme
+===================================================== */
+
+body{
+
+    background:#0d1117;
+
+    color:#ffffff;
+
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+
+}
+
+/* ===============================
+   Headings
+================================ */
+
+.neon{
+
+    color:#00ff99;
+
+    text-shadow:
+        0 0 5px #00ff99,
+        0 0 10px #00ff99,
+        0 0 20px #00ff99;
+
+    font-weight:bold;
+
+}
+
+/* ===============================
+   Upload Card
+================================ */
+
+.upload-card{
+
+    background:#161b22;
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:
+        0 0 20px rgba(0,255,153,0.15);
+
+}
+
+/* ===============================
+   Summary Cards
+================================ */
+
+.summary-card{
+
+    background:#161b22;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+    transition:0.3s;
+
+    border-left:5px solid #00ff99;
+
+}
+
+.summary-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 0 20px rgba(0,255,153,0.35);
+
+}
+
+.summary-card h5{
+
+    color:#bdbdbd;
+
+}
+
+.summary-card h2{
+
+    color:#00ff99;
+
+    font-weight:bold;
+
+}
+
+/* ===============================
+   Variants
+================================ */
+
+.summary-card.success{
+
+    border-left:5px solid #28a745;
+
+}
+
+.summary-card.success h2{
+
+    color:#28a745;
+
+}
+
+.summary-card.danger{
+
+    border-left:5px solid #ff4d4d;
+
+}
+
+.summary-card.danger h2{
+
+    color:#ff4d4d;
+
+}
+
+/* ===============================
+   Dashboard Cards
+================================ */
+
+.dashboard-card{
+
+    background:#161b22;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    box-shadow:
+        0 0 15px rgba(0,255,153,0.12);
+
+}
+
+/* ===============================
+   Feature Cards
+================================ */
+
+.feature-card{
+
+    background:#161b22;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    transition:0.3s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(0,255,153,0.25);
+
+}
+
+.feature-card h4{
+
+    color:#00ff99;
+
+}
+
+/* ===============================
+   Buttons
+================================ */
+
+.btn-success{
+
+    background:#00cc66;
+
+    border:none;
+
+}
+
+.btn-success:hover{
+
+    background:#00ff99;
+
+    color:#000;
+
+}
+
+.btn-secondary{
+
+    margin-left:15px;
+
+}
+
+/* ===============================
+   Tables
+================================ */
+
+.table{
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.table thead{
+
+    background:#00ff99;
+
+    color:#000;
+
+}
+
+.table tbody tr:hover{
+
+    background:#21262d;
+
+}
+
+/* ===============================
+   File Upload
+================================ */
+
+input[type=file]{
+
+    background:#21262d;
+
+    color:#fff;
+
+}
+
+/* ===============================
+   Alerts
+================================ */
+
+.alert{
+
+    border-radius:10px;
+
+}
+
+/* ===============================
+   Footer
+================================ */
+
+footer{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    color:#9ca3af;
+
+}
+
+/* ===============================
+   Responsive
+================================ */
+
+@media(max-width:768px){
+
+.summary-card{
+
+    margin-bottom:15px;
+
+}
+
+.dashboard-card{
+
+    margin-top:20px;
+
+}
+
+.btn-lg{
+
+    width:100%;
+
+    margin-bottom:10px;
+
+}
+
+.btn-secondary{
+
+    margin-left:0;
+
+}
+
+}

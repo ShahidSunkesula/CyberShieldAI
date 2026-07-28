@@ -1,0 +1,16 @@
+                precision    recall  f1-score   support
+
+      Analysis       0.00      0.00      0.00      2000
+      Backdoor       0.97      0.02      0.04      1746
+           DoS       0.34      0.56      0.42     12264
+      Exploits       0.73      0.62      0.67     33393
+       Fuzzers       0.73      0.14      0.24     18184
+       Generic       0.93      0.98      0.95     40000
+        Normal       0.76      0.98      0.86     56000
+Reconnaissance       0.92      0.66      0.77     10491
+     Shellcode       0.74      0.34      0.46      1133
+         Worms       0.69      0.14      0.23       130
+
+      accuracy                           0.75    175341
+     macro avg       0.68      0.44      0.46    175341
+  weighted avg       0.76      0.75      0.72    175341
